@@ -1,0 +1,16 @@
+# Build output
+build/
+dist/
+*.manifest
+*.spec.bak
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime state (these live in %LOCALAPPDATA%\PS5 Rich Presence)
+config.json
+games.json
+ps5rpc.log

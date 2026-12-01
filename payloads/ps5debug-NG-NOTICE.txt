@@ -1,0 +1,16 @@
+Third-party component: ps5debug-NG v1.3.2
+Bundled file: ps5debug-NG_v1.3.2.elf
+License: GNU General Public License, version 3.0 (GPL-3.0)
+
+Upstream source and project:
+https://github.com/Pharaoh2k/ps5debug-NG
+
+Upstream releases:
+https://github.com/Pharaoh2k/ps5debug-NG/releases
+
+The GPL-3.0 license text is included in the repository at ../LICENSES/GPL-3.0.txt.
+The upstream repository and release history provide the payload source.
+
+If redistributing a build that contains this payload, include the license text
+and provide the complete corresponding source or another source offer that
+complies with GPL-3.0.

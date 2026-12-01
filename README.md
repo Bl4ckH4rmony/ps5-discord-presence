@@ -150,14 +150,15 @@ see [Third-party payload license and source](#third-party-payload-license-and-so
 The executable bundles `payloads/ps5debug-NG_v1.3.2.elf`, a PS5 debug payload
 licensed under **GNU GPL version 3.0**. Its upstream project and release/source
 history are available at [Pharaoh2k/ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG)
-and [its releases](https://github.com/Pharaoh2k/ps5debug-NG/releases); the upstream
-repository includes the `LICENSE.txt` text.
+and [its releases](https://github.com/Pharaoh2k/ps5debug-NG/releases). A copy of
+the GPL-3.0 license text is included at [LICENSES/GPL-3.0.txt](./LICENSES/GPL-3.0.txt);
+the payload-specific notice and source links are in `payloads/ps5debug-NG-NOTICE.txt`.
 
 This local test build remains a single executable. If you redistribute an
-executable containing this payload, accompany it with the GPL-3.0 license text
-and provide the complete corresponding source code or another source offer that
-complies with GPL-3.0. Do not treat the standalone test executable as a
-redistribution package by itself.
+executable containing this payload, accompany it with the included GPL-3.0
+license text and provide the complete corresponding source code or another
+source offer that complies with GPL-3.0. Do not treat the standalone test
+executable as a redistribution package by itself.
 
 ### Layout
 
